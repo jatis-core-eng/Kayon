@@ -1,0 +1,69 @@
+{
+  "users": [
+    {
+      "id": "1776486326022",
+      "fullName": "Tester",
+      "email": "tester@earth.com",
+      "username": "tester",
+      "password": "$2b$10$7G0M.Ur0l0V/5leEuFHvaO34hE3cos/usmBMe.ovVcAPQhvHPQ5j2",
+      "points": 0,
+      "totalCo2": 0.15,
+      "habitsCount": 1,
+      "createdAt": "2026-04-18T04:25:26.022Z"
+    }
+  ],
+  "habits": [
+    {
+      "id": "tumbler",
+      "name": "Bawa Tumbler",
+      "icon": "🥤",
+      "co2": 0.15
+    },
+    {
+      "id": "transport",
+      "name": "Naik Angkutan Umum",
+      "icon": "🚌",
+      "co2": 1
+    },
+    {
+      "id": "lights",
+      "name": "Matikan Lampu",
+      "icon": "💡",
+      "co2": 0.05
+    },
+    {
+      "id": "bag",
+      "name": "Bawa Tas Belanja",
+      "icon": "🛍️",
+      "co2": 0.1
+    },
+    {
+      "id": "meal",
+      "name": "Makan Sayur (No Meat)",
+      "icon": "🥗",
+      "co2": 1.5
+    },
+    {
+      "id": "dryer",
+      "name": "Jemur Pakaian (No Dryer)",
+      "icon": "🧺",
+      "co2": 1
+    },
+    {
+      "id": "shower",
+      "name": "Mandi Singkat (<5 min)",
+      "icon": "🚿",
+      "co2": 0.5
+    }
+  ],
+  "logs": [
+    {
+      "userId": "1776486326022",
+      "habitId": "tumbler",
+      "habitName": "Bawa Tumbler",
+      "co2Saved": 0.15,
+      "timestamp": "2026-04-18T04:28:29.949Z",
+      "photo": "data:image/png;base64,"
+    }
+  ]
+}
